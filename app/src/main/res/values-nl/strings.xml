@@ -194,8 +194,6 @@
   <string name="Security_MobileApp_COPY">"eduID mobiele app"</string>
   <string name="Security_RecoveryOptions_COPY">"Herstelopties"</string>
   <string name="Security_SMS_COPY">"sms"</string>
-  <string name="Security_RecoveryCode_COPY">"Back-upcode"</string>
-  <string name="Security_RecoveryCodeHopeful_COPY">"Hopelijk ergens veilig opgeborgen"</string>
   <string name="Security_ReceiveCodeAt_COPY">"Je ontvangt eenmalige codes op: ** ** *** %1$s"</string>
   <string name="Security_AddPassword_COPY">"Wachtwoord toevoegen"</string>
   <string name="Security_PasswordPlaceholder_COPY">"• • • • • • • • • •"</string>
@@ -935,7 +933,6 @@
   <string name="LogInWithEmailCode_Problems_COPY">"Problemen?"</string>
   <string name="LogInWithEmailCode_ResendTheCode_COPY">"Stuur de code opnieuw"</string>
   <string name="LogInWithEmailCode_CodeHasBeenResent_COPY">"De code is opnieuw verzonden naar je e-mailadres."</string>
-  <string name="UseApp_NotificationsNotPossible_COPY">"Let op: pushberichten zijn uitgeschakeld op deze telefoon"</string>
   <string name="Button_OK_COPY">"OK"</string>
   <string name="Button_Cancel_COPY">"Annuleren"</string>
   <string name="Button_Retry_COPY">"Probeer opnieuw"</string>

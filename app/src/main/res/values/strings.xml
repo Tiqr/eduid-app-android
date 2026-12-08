@@ -194,8 +194,6 @@
   <string name="Security_MobileApp_COPY">"eduID mobile App"</string>
   <string name="Security_RecoveryOptions_COPY">"Recovery options"</string>
   <string name="Security_SMS_COPY">"SMS"</string>
-  <string name="Security_RecoveryCode_COPY">"Backup Code"</string>
-  <string name="Security_RecoveryCodeHopeful_COPY">"Stored somewhere safe hopefully"</string>
   <string name="Security_ReceiveCodeAt_COPY">"You'll receive one-time codes at: ** ** *** %1$s"</string>
   <string name="Security_AddPassword_COPY">"Add a password"</string>
   <string name="Security_PasswordPlaceholder_COPY">"• • • • • • • • • •"</string>
@@ -935,7 +933,6 @@
   <string name="LogInWithEmailCode_Problems_COPY">"Problems?"</string>
   <string name="LogInWithEmailCode_ResendTheCode_COPY">"Resend the code"</string>
   <string name="LogInWithEmailCode_CodeHasBeenResent_COPY">"The code has been resent to your email address."</string>
-  <string name="UseApp_NotificationsNotPossible_COPY">"Note: push notifications are disabled on this phone"</string>
   <string name="Button_OK_COPY">"OK"</string>
   <string name="Button_Cancel_COPY">"Cancel"</string>
   <string name="Button_Retry_COPY">"Retry"</string>
